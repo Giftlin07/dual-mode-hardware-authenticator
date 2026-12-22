@@ -1,0 +1,20 @@
+# Compiled binaries
+test_totp
+totp_cli
+*.o
+
+# Build directories
+build/
+
+# Secrets
+.env
+.env.*
+*.secret
+secrets/
+
+# macOS
+.DS_Store
+
+# Private keys and certificates
+*.pem
+*.key
